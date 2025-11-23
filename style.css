@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background: black;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    cursor: none;
+}
+
+
+img {
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    transform: translate(-50%,-50%);
+
+
+}
+
